@@ -45,7 +45,7 @@ where the two links lean apart too far to recover with 15 N.
 Requires Python 3.11 or newer.
 
 ```bash
-git clone CLONE_URL_PLACEHOLDER
+git clone https://github.com/CadenAP210/ai-pendulum.git
 cd ai-pendulum
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
